@@ -49,4 +49,3 @@ O projeto funciona através de uma comunicação entre duas partes:
 
 ---
 
-Desenvolvido por [Seu Nome](https://github.com/seu-usuario)
